@@ -3,8 +3,8 @@
   "short_name": "Vikingo Kherrou S.L.U",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#faf8f4",
-  "theme_color": "#191814",
+  "background_color": "#f8fafb",
+  "theme_color": "#12181e",
   "icons": [
     {
       "src": "assets/img/icon-192.png",
