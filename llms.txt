@@ -47,11 +47,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://vikingokherrouslu.vilanovailageltru.info/) — default
-- [Español](https://vikingokherrouslu.vilanovailageltru.info/es/)
-- [English](https://vikingokherrouslu.vilanovailageltru.info/en/)
+- [Català](https://vikingo-kherrou-s-l-u.vilanovailageltru.info/) — default
+- [Español](https://vikingo-kherrou-s-l-u.vilanovailageltru.info/es/)
+- [English](https://vikingo-kherrou-s-l-u.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://vikingokherrouslu.vilanovailageltru.info
-- Sitemap: https://vikingokherrouslu.vilanovailageltru.info/sitemap.xml
+- Home: https://vikingo-kherrou-s-l-u.vilanovailageltru.info
+- Sitemap: https://vikingo-kherrou-s-l-u.vilanovailageltru.info/sitemap.xml

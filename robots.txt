@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://vikingokherrouslu.vilanovailageltru.info/sitemap.xml
+Sitemap: https://vikingo-kherrou-s-l-u.vilanovailageltru.info/sitemap.xml
